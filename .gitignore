@@ -1,0 +1,14 @@
+# 忽略数据集
+data/
+
+# 忽略训练好的模型权重文件（避免上传太大体积）
+saved_models/
+*.pth
+
+# 忽略 Python 编译缓存
+__pycache__/
+*.pyc
+
+# 忽略 IDE 配置文件（VS Code / PyCharm）
+.vscode/
+.idea/
