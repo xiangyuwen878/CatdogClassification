@@ -12,3 +12,6 @@ __pycache__/
 # 忽略 IDE 配置文件（VS Code / PyCharm）
 .vscode/
 .idea/
+
+# 本地任务材料和截图，不上传 GitHub
+现在任务/

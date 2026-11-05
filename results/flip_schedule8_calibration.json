@@ -1,0 +1,12 @@
+{
+  "experiment": "flip_schedule8",
+  "model_path": "C:\\Users\\Lenovo\\Desktop\\PythonSpecificProjects\\02_catdog_classification\\saved_models\\catdog_flip_schedule8.pth",
+  "seed": 42,
+  "validation_size": 1600,
+  "score_definition": "logit_dog - logit_cat",
+  "decision_rule": "score > threshold => dog, otherwise cat",
+  "threshold": -0.6357002258300781,
+  "validation_accuracy": 97.12499976158142,
+  "validation_cat_accuracy": 97.4041998386383,
+  "validation_dog_accuracy": 96.83944582939148
+}

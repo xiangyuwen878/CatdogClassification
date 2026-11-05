@@ -1,0 +1,22 @@
+{
+  "experiment": "flip_calibrated",
+  "model_path": "C:\\Users\\Lenovo\\Desktop\\PythonSpecificProjects\\02_catdog_classification\\saved_models\\catdog_flip.pth",
+  "calibration_threshold": -1.4852409362792969,
+  "classes": {
+    "cats": {
+      "correct": 950,
+      "total": 1000,
+      "accuracy": 95.0
+    },
+    "dogs": {
+      "correct": 953,
+      "total": 1000,
+      "accuracy": 95.3
+    }
+  },
+  "overall": {
+    "correct": 1903,
+    "total": 2000,
+    "accuracy": 95.15
+  }
+}

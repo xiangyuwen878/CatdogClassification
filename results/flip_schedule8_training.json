@@ -1,0 +1,88 @@
+{
+  "experiment": "flip_schedule8",
+  "use_augmentation": true,
+  "augmentation_mode": "flip",
+  "seed": 42,
+  "epochs": 8,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "loss": "CrossEntropyLoss",
+  "backbone": "ResNet18 (ImageNet pretrained)",
+  "train_size": 6400,
+  "val_size": 1600,
+  "best_epoch": 7,
+  "best_val_accuracy": 96.9375,
+  "model_path": "C:\\Users\\Lenovo\\Desktop\\PythonSpecificProjects\\02_catdog_classification\\saved_models\\catdog_flip_schedule8.pth",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.20136933985631914,
+      "train_accuracy": 91.515625,
+      "val_loss": 0.1514772755652666,
+      "val_accuracy": 93.6875,
+      "learning_rate": 0.001
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.13195170378312468,
+      "train_accuracy": 94.890625,
+      "val_loss": 0.2108397015184164,
+      "val_accuracy": 89.4375,
+      "learning_rate": 0.001
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1273929462931119,
+      "train_accuracy": 94.734375,
+      "val_loss": 0.16392016127705575,
+      "val_accuracy": 92.5625,
+      "learning_rate": 0.001
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.09594440411077812,
+      "train_accuracy": 96.328125,
+      "val_loss": 0.19799527004361153,
+      "val_accuracy": 91.5625,
+      "learning_rate": 0.001
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.09568521122680977,
+      "train_accuracy": 96.15625,
+      "val_loss": 0.15529552588239312,
+      "val_accuracy": 94.3125,
+      "learning_rate": 0.001
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.044527662217442414,
+      "train_accuracy": 98.4375,
+      "val_loss": 0.09221602478995919,
+      "val_accuracy": 96.375,
+      "learning_rate": 0.0003
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.021884955555578928,
+      "train_accuracy": 99.28125,
+      "val_loss": 0.09549627097090706,
+      "val_accuracy": 96.9375,
+      "learning_rate": 0.0003
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.016172675122579677,
+      "train_accuracy": 99.453125,
+      "val_loss": 0.10200452435645274,
+      "val_accuracy": 96.75,
+      "learning_rate": 0.0003
+    }
+  ],
+  "learning_rate_schedule": {
+    "initial_learning_rate": 0.001,
+    "decay_start_epoch": 5,
+    "late_learning_rate": 0.0003
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "experiment": "augmentation",
+  "use_augmentation": true,
+  "seed": 42,
+  "epochs": 5,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "loss": "CrossEntropyLoss",
+  "backbone": "ResNet18 (ImageNet pretrained)",
+  "train_size": 6400,
+  "val_size": 1600,
+  "best_epoch": 5,
+  "best_val_accuracy": 93.5625,
+  "model_path": "C:\\Users\\Lenovo\\Desktop\\PythonSpecificProjects\\02_catdog_classification\\saved_models\\catdog_augmentation.pth",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.1999894821085036,
+      "train_accuracy": 91.578125,
+      "val_loss": 0.1709162149578333,
+      "val_accuracy": 93.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1265172603726387,
+      "train_accuracy": 95.109375,
+      "val_loss": 0.1574039287120104,
+      "val_accuracy": 93.1875
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.12270730039570481,
+      "train_accuracy": 95.046875,
+      "val_loss": 0.2124895565211773,
+      "val_accuracy": 91.0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.10507536781486124,
+      "train_accuracy": 95.90625,
+      "val_loss": 0.6120199459791184,
+      "val_accuracy": 81.0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.10155949309235439,
+      "train_accuracy": 96.0625,
+      "val_loss": 0.14606875479221343,
+      "val_accuracy": 93.5625
+    }
+  ]
+}

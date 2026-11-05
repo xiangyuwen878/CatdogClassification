@@ -1,0 +1,12 @@
+{
+  "experiment": "flip",
+  "model_path": "C:\\Users\\Lenovo\\Desktop\\PythonSpecificProjects\\02_catdog_classification\\saved_models\\catdog_flip.pth",
+  "seed": 42,
+  "validation_size": 1600,
+  "score_definition": "logit_dog - logit_cat",
+  "decision_rule": "score > threshold => dog, otherwise cat",
+  "threshold": -1.4852409362792969,
+  "validation_accuracy": 95.06250023841858,
+  "validation_cat_accuracy": 94.80840563774109,
+  "validation_dog_accuracy": 95.32237648963928
+}

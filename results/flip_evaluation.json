@@ -1,0 +1,21 @@
+{
+  "experiment": "flip",
+  "model_path": "C:\\Users\\Lenovo\\Desktop\\PythonSpecificProjects\\02_catdog_classification\\saved_models\\catdog_flip.pth",
+  "classes": {
+    "cats": {
+      "correct": 977,
+      "total": 1000,
+      "accuracy": 97.7
+    },
+    "dogs": {
+      "correct": 906,
+      "total": 1000,
+      "accuracy": 90.6
+    }
+  },
+  "overall": {
+    "correct": 1883,
+    "total": 2000,
+    "accuracy": 94.15
+  }
+}

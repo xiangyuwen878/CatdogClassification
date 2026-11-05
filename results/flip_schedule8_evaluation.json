@@ -1,0 +1,22 @@
+{
+  "experiment": "flip_schedule8",
+  "model_path": "C:\\Users\\Lenovo\\Desktop\\PythonSpecificProjects\\02_catdog_classification\\saved_models\\catdog_flip_schedule8.pth",
+  "calibration_threshold": null,
+  "classes": {
+    "cats": {
+      "correct": 976,
+      "total": 1000,
+      "accuracy": 97.6
+    },
+    "dogs": {
+      "correct": 969,
+      "total": 1000,
+      "accuracy": 96.9
+    }
+  },
+  "overall": {
+    "correct": 1945,
+    "total": 2000,
+    "accuracy": 97.25
+  }
+}

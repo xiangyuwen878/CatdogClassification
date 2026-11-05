@@ -10,6 +10,15 @@ TRAIN_DATA_DIR = os.path.join(DATA_DIR, "training_set")
 # 模型存放目录及文件名
 SAVED_MODELS_DIR = os.path.join(BASE_DIR, "saved_models")
 MODEL_SAVE_PATH = os.path.join(SAVED_MODELS_DIR, "catdog_model.pth")
+BASELINE_MODEL_SAVE_PATH = os.path.join(SAVED_MODELS_DIR, "catdog_baseline.pth")
+FLIP_MODEL_SAVE_PATH = os.path.join(SAVED_MODELS_DIR, "catdog_flip.pth")
+FLIP_SCHEDULE8_MODEL_SAVE_PATH = os.path.join(
+    SAVED_MODELS_DIR, "catdog_flip_schedule8.pth"
+)
+AUGMENTATION_MODEL_SAVE_PATH = os.path.join(SAVED_MODELS_DIR, "catdog_augmentation.pth")
+
+# 实验指标保存目录
+RESULTS_DIR = os.path.join(BASE_DIR, "results")
 
 # ================= 2. 训练超参数 =================
 BATCH_SIZE = 32

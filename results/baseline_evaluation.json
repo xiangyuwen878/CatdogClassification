@@ -1,0 +1,21 @@
+{
+  "experiment": "baseline",
+  "model_path": "C:\\Users\\Lenovo\\Desktop\\PythonSpecificProjects\\02_catdog_classification\\saved_models\\catdog_baseline.pth",
+  "classes": {
+    "cats": {
+      "correct": 981,
+      "total": 1000,
+      "accuracy": 98.1
+    },
+    "dogs": {
+      "correct": 885,
+      "total": 1000,
+      "accuracy": 88.5
+    }
+  },
+  "overall": {
+    "correct": 1866,
+    "total": 2000,
+    "accuracy": 93.3
+  }
+}

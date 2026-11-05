@@ -1,0 +1,21 @@
+{
+  "experiment": "augmentation",
+  "model_path": "C:\\Users\\Lenovo\\Desktop\\PythonSpecificProjects\\02_catdog_classification\\saved_models\\catdog_augmentation.pth",
+  "classes": {
+    "cats": {
+      "correct": 932,
+      "total": 1000,
+      "accuracy": 93.2
+    },
+    "dogs": {
+      "correct": 965,
+      "total": 1000,
+      "accuracy": 96.5
+    }
+  },
+  "overall": {
+    "correct": 1897,
+    "total": 2000,
+    "accuracy": 94.85
+  }
+}
